@@ -1,0 +1,14 @@
+.card {
+  margin-top: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card-img-top {
+  object-fit: cover;
+  height: 200px;
+}
+
+.card-body {
+  background-color: #fff;
+}
